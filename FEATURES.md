@@ -26,6 +26,6 @@ Evidence: dev https://dev.openpride.run rev `16f33c2` — API tests 18/18, signe
 | Apple push / Sign in with Apple (OP-EVO-015) | — | — | — | externally blocked | Needs Apple credentials |
 | Privacy-safe aggregate analytics + admin tab (OP-EVO-017) | ✓ | — | ✓ | verified | No per-user data; DNT/GPC + synthetic excluded; consent-based for members |
 | Recurring QA every 4 h (OP-EVO-019) | — | — | — | verified | openpride-qa.timer: dev journey + read-only prod smoke |
-| iOS App Store submission | — | — | — | externally blocked | Needs App ID + App Store provisioning profile; submission through the authorized release owner |
+| iOS App Store submission | — | — | — | externally blocked | App ID + App Store profile created and signed IPA 1.0.0 (202612050002) built on mac128; app record, upload and submission go through Boss (master host offline) |
 
 Repositories: [openpride](https://github.com/open-group-ai/openpride) · [openpride-ios](https://github.com/open-group-ai/openpride-ios) · [docs-openpride](https://github.com/open-group-ai/docs-openpride) · [docs-dev-openpride](https://github.com/open-group-ai/docs-dev-openpride)
