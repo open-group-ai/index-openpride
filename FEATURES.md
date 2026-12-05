@@ -22,7 +22,7 @@ Evidence: dev https://dev.openpride.run rev `16f33c2` — API tests 18/18, signe
 | Universal links (AASA) | — | ✓ | ✓ | implemented | AASA served in production; needs an App Store build to verify on device |
 | Payments / subscriptions | — | — | — | planned | No approved provider; nothing on sale |
 | Calendar subscription feed (private, revocable) + Google Calendar / map links (OP-EVO-015) | ✓ | partial | ✓ | verified | Prod 2ea4dce; iOS has EventKit export (permission flow not automatable) |
-| Web Push (VAPID) (OP-EVO-015) | ✓ | — | ✓ | implemented | Real browser delivery not yet verified (automated Chrome refuses push registration) |
+| Web Push (VAPID) (OP-EVO-015) | ✓ | — | ✓ | verified | Real delivery via Mozilla autopush verified on dev + prod (push-verify.mjs); browser display path not automated |
 | Apple push / Sign in with Apple (OP-EVO-015) | — | — | — | externally blocked | Needs Apple credentials |
 | Privacy-safe aggregate analytics + admin tab (OP-EVO-017) | ✓ | — | ✓ | verified | No per-user data; DNT/GPC + synthetic excluded; consent-based for members |
 | Recurring QA every 4 h (OP-EVO-019) | — | — | — | verified | openpride-qa.timer: dev journey + read-only prod smoke |
