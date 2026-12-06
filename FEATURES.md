@@ -21,6 +21,7 @@ Evidence: dev https://dev.openpride.run rev `16f33c2` — API tests 18/18, signe
 | Cross-source merge with provenance (“Also listed by”) and stale auto-unlist after 28 days (§2.1) | ✓ | — | ✓ | verified | Hourly stale_sweep; never deletes; DB tests on dev; no imports run in production yet |
 | Scheduled source refresh (daily/weekly/monthly): confirms unchanged records, changes wait for human review (§2.1) | ✓ | — | ✓ | verified | Prod 523f535, migration 0010; no auto-publish; admin notified on new pending changes |
 | Partner team invitations: accept/decline, no account enumeration, owner-only admin role, revoke, audited (§2.1/§2.4) | ✓ | — | ✓ | verified | Prod 9e3abfc, migration 0011; signed-in flow verified on dev with synthetic accounts |
+| Accessibility audit (axe WCAG 2.1 AA, 1440/390, light/dark) (§4) | ✓ | — | — | verified | 25 pages clean on dev (public + signed-in); prod public 40/40 clean (2d09848); iOS VoiceOver audit still open (mac128) |
 | Concierge data retention: conversation/step inputs cleared after 180 days idle; receipts and audit kept (§2.5) | — | — | ✓ | verified | Worker cleanup job runs in prod; privacy page updated (pt/en/es) |
 | Performance budgets (§5) | ✓ | — | ✓ | verified | Prod mobile LCP ≤ 2.0 s, CLS ≤ 0.005, ≤ 278 KB; see docs-dev-openpride/operations/performance-budgets.md. iOS launch metrics need mac128 |
 | Places with provenance, trust status, freshness, corrections | ✓ | ✓ | ✓ | verified | Verification requires a human admin |
