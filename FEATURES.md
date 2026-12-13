@@ -5,6 +5,7 @@ Evidence: dev https://dev.openpride.run rev `16f33c2` — API tests 18/18, signe
 
 | Area | Web | iOS | API | Status | Notes |
 |---|---|---|---|---|---|
+| Plan change alerts and event replacement | ✓ | ✓ (source) | ✓ | implemented | [Native filters, source changes and owner preview](https://github.com/open-group-ai/openpride-ios/pull/26). Distribution pending. |
 | Localized Concierge suggestions | ✓ | — | ✓ | implemented | [Lisbon and Oporto aliases, local Sunday cutoff and language fallback](https://github.com/open-group-ai/openpride/pull/250). Native iOS request verified with isolated transport in both inference modes. Device acceptance remains open. |
 | Concierge handoff and recovery | ✓ | — | ✓ | implemented | [Private homepage submission and editable Porto searches](https://github.com/open-group-ai/openpride/pull/247). [Gateway and confirmation controls](https://github.com/open-group-ai/openpride/pull/245). EN, PT and ES fixture coverage. Device acceptance stays open. |
 | Private discovery and series updates | ✓ | — | ✓ | implemented | [Web and API production 1e765a7355c3](https://github.com/open-group-ai/openpride/pull/234). Local keyword and access filters, one receipt per member and changed occurrence, mute and resume. [Account language and chat isolation](https://github.com/open-group-ai/openpride/pull/236). Device and visual acceptance remain open. |
