@@ -5,6 +5,7 @@ Evidence: dev https://dev.openpride.run rev `16f33c2` — API tests 18/18, signe
 
 | Area | Web | iOS | API | Status | Notes |
 |---|---|---|---|---|---|
+| Localized Concierge suggestions | ✓ | — | ✓ | implemented | [Lisbon and Oporto aliases, local Sunday cutoff and language fallback](https://github.com/open-group-ai/openpride/pull/250). Native iOS request verified with isolated transport in both inference modes. Device acceptance remains open. |
 | Concierge handoff and recovery | ✓ | — | ✓ | implemented | [Private homepage submission and editable Porto searches](https://github.com/open-group-ai/openpride/pull/247). [Gateway and confirmation controls](https://github.com/open-group-ai/openpride/pull/245). EN, PT and ES fixture coverage. Device acceptance stays open. |
 | Private discovery and series updates | ✓ | — | ✓ | implemented | [Web and API production 1e765a7355c3](https://github.com/open-group-ai/openpride/pull/234). Local keyword and access filters, one receipt per member and changed occurrence, mute and resume. [Account language and chat isolation](https://github.com/open-group-ai/openpride/pull/236). Device and visual acceptance remain open. |
 | Development role isolation | ✓ | — | ✓ | partial | [Guards deployed at 8028da643509](https://github.com/open-group-ai/openpride/pull/229). Eight different role logins checked in isolation. [Vault items staged](https://github.com/open-group-ai/openpride/blob/develop/Demo%20Credentials.md). Development routing and licensed population outstanding. No production demo. |
