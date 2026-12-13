@@ -19,7 +19,7 @@ Evidence: dev https://dev.openpride.run rev `16f33c2` — API tests 18/18, signe
 | Private plan items and source-bound receipts | ✓ | partial | ✓ | implemented | [Production 6b22500f3405](https://github.com/open-group-ai/openpride/pull/217). [iOS](https://github.com/open-group-ai/openpride-ios/pull/22) and [Android](https://github.com/open-group-ai/openpride-android/pull/17) bind selected actions to the reviewed run. Identical confirmations replay one receipt. Changed events require review. Deployment verified by revision, service status and artifact hashes. |
 | Google Calendar and Eventbrite supply | partial | — | ✓ | partial | Organizer adapters exist. Production grants and reviewed imports remain outstanding. Lisbon launch gate remains closed. |
 | Public discovery: events, organizations, resources, news | ✓ | ✓ | ✓ | verified | Demo content labelled “Demo”; never shown in production |
-| Event detail, RSVP + waitlist (OpenPride-owned events) | ✓ | ✓ | ✓ | verified | Imported OpenParty events hand off to OpenParty; no local RSVP |
+| Event detail, RSVP + waitlist (OpenPride-owned events) | ✓ | ✓ | ✓ | verified | Web shows confirmed counts after waitlist promotion. Imported events hand off to OpenParty for RSVP. |
 | Community: groups, posts, comments, reactions, polls | ✓ | ✓ | ✓ | implemented | [Group access](https://github.com/open-group-ai/openpride/pull/226) respects membership, blocks and moderation in rosters, comments and feeds. |
 | Organizer studio: orgs, events, publish, volunteers, social drafts | ✓ | — | ✓ | implemented | Social drafts are never auto-posted |
 | Admin console: moderation, news sources, integrations, audit | ✓ | — | ✓ | implemented | |
