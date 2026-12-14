@@ -5,6 +5,7 @@ Evidence: dev https://dev.openpride.run rev `16f33c2` — API tests 18/18, signe
 
 | Area | Web | iOS | API | Status | Notes |
 |---|---|---|---|---|---|
+| Home and sidebar navigation | — | ✓ | — | implemented | [iOS af6ddd7](https://github.com/open-group-ai/openpride-ios/pull/32) keeps the Home Concierge card and names both account options. Device and store confirmation pending. |
 | Mobile discovery navigation | ✓ | — | — | implemented | [Wrapping tabs, safe-area clearance and filter controls](https://github.com/open-group-ai/openpride/pull/314). Independent mobile confirmation pending. |
 | Plan change alerts and event replacement | ✓ | ✓ (source) | ✓ | implemented | [Native filters, source changes and owner preview](https://github.com/open-group-ai/openpride-ios/pull/26). Distribution pending. |
 | Localized Concierge suggestions | ✓ | — | ✓ | implemented | [Lisbon and Oporto aliases, local Sunday cutoff and language fallback](https://github.com/open-group-ai/openpride/pull/250). Native iOS request verified with isolated transport in both inference modes. Device acceptance remains open. |
