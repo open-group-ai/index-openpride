@@ -8,6 +8,9 @@ OpenPride is the global, public, non-adult LGBTQ+ community and lifestyle platfo
 |---|---|---|
 | Web, API and agents | https://github.com/open-group-ai/openpride | develop |
 | Native iOS | https://github.com/open-group-ai/openpride-ios | develop |
+| Native Android | https://github.com/open-group-ai/openpride-android | develop |
+| Chrome (shared Open Group extension, OpenPride module) | https://github.com/open-group-ai/open-group-ai-chrome-extension | develop |
+| Chrome (standalone extension, retired as a release path) | https://github.com/open-group-ai/openpride-chrome-extension | develop |
 | Product documentation | https://github.com/open-group-ai/docs-openpride | develop |
 | Engineering documentation | https://github.com/open-group-ai/docs-dev-openpride | develop |
 | Index | https://github.com/open-group-ai/index-openpride | develop |
@@ -31,4 +34,6 @@ This index must be updated from merged implementation and verification evidence.
 ## Canonical specification
 
 The complete app-creation and implementation specification is stored in:
-https://github.com/open-group-ai/openpride/tree/develop/prompts/tasks/pending
+https://github.com/open-group-ai/openpride/blob/develop/prompts/tasks/2026-12-05-openpride-ai-native-lgbtq-community-lifestyle-platform.md
+
+Later task records are in https://github.com/open-group-ai/openpride/tree/develop/prompts/tasks.
