@@ -6,5 +6,4 @@ This repository is the navigation and status index for OpenPride. Keep repositor
 
 Only mark a feature implemented or verified when code and evidence support that status. Distinguish planned, implemented, verified and externally blocked. Never infer production readiness from a merged PR, mock, README or repository presence alone.
 
-Canonical product specification:
-https://github.com/open-group-ai/openpride/blob/develop/prompts/tasks/2026-12-05-openpride-ai-native-lgbtq-community-lifestyle-platform.md
+Publish each need once in [Open Group findings](https://github.com/open-group-ai/prompts/tree/main/findings/openpride.run). Follow the [central lifecycle](https://github.com/open-group-ai/prompts/blob/main/findings/README.md) for claims, GitHub owner actions, verification and deletion.
